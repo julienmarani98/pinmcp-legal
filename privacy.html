@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PIN MCP</title>
+  <meta name="robots" content="index, follow" />
+  <style>
+    body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 24px; color: #111; }
+    h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    p, li { margin: 8px 0; }
+    code { font-size: 14px; background: #f5f5f5; padding: 1px 5px; border-radius: 4px; }
+    .meta { color: #666; font-size: 14px; }
+    a { color: #0a58ca; }
+    nav a { display: inline-block; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <nav><a href="./">&larr; Back</a></nav>
+
+  <h1>Privacy Policy — PIN MCP</h1>
+  <p class="meta">Effective date: 2026-05-12 &middot; Last updated: 2026-05-12</p>
+
+  <h2>1. Who this applies to</h2>
+  <p>PIN MCP (the &ldquo;App&rdquo;) is a single-user personal automation tool
+  operated by <strong>Julien Marani</strong>. The only end user is the operator.
+  No accounts are created for third parties. The App is self-hosted on a
+  private server controlled solely by the operator.</p>
+
+  <h2>2. What we collect</h2>
+  <p>When the operator authorizes the App via Pinterest OAuth, the App stores:</p>
+  <ul>
+    <li>The Pinterest access token and refresh token, encrypted at rest with
+        AES-256-GCM using a key that never leaves the operator&rsquo;s server.</li>
+    <li>The Pinterest account username associated with the authorization.</li>
+    <li>The OAuth scopes granted by the operator.</li>
+  </ul>
+  <p>No personally identifiable information is collected from any other user.
+  The App does not call any Pinterest endpoint that would return data about
+  other Pinterest users beyond what is already public.</p>
+
+  <h2>3. How we use it</h2>
+  <p>The tokens are used solely to call the Pinterest API v5 on behalf of the
+  operator, to:</p>
+  <ul>
+    <li>Search public pins and boards by free-text query.</li>
+    <li>List the operator&rsquo;s own boards and their contents.</li>
+    <li>Fetch full pin metadata (title, description, image URLs).</li>
+    <li>Bundle selected pin images into a temporary zip file for the
+        operator&rsquo;s personal marketing reference work.</li>
+  </ul>
+
+  <h2>4. What we do not do</h2>
+  <ul>
+    <li>We do not share, sell, or transfer any data to third parties.</li>
+    <li>We do not redistribute Pinterest content publicly.</li>
+    <li>We do not run advertising, tracking pixels, or analytics.</li>
+    <li>We do not post, modify, or delete Pinterest content.</li>
+  </ul>
+
+  <h2>5. Data storage and retention</h2>
+  <p>All data is stored on a private VPS controlled by the operator, in an
+  encrypted SQLite database. Downloaded image bundles expire automatically
+  after 1 hour and the underlying files are removed from disk. Pinterest
+  tokens persist until the operator revokes them or deletes the App from
+  the server.</p>
+
+  <h2>6. Your rights</h2>
+  <p>The operator can revoke the App&rsquo;s Pinterest access at any time from
+  <a href="https://www.pinterest.com/settings/apps">pinterest.com/settings/apps</a>
+  and the App will lose access immediately.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>This policy may be updated. The current version is always available at
+  the URL referenced in the Pinterest developer dashboard.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions: <a href="mailto:julienmarani98@gmail.com">julienmarani98@gmail.com</a></p>
+</body>
+</html>

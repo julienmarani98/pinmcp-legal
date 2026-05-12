@@ -1,0 +1,8 @@
+.DS_Store
+.AppleDouble
+.idea/
+.vscode/
+.claude/
+*.bak
+*.swp
+*.swo

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>App Purpose — PIN MCP</title>
+  <meta name="robots" content="index, follow" />
+  <style>
+    body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 24px; color: #111; }
+    h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    p, li { margin: 8px 0; }
+    code { font-size: 14px; background: #f5f5f5; padding: 1px 5px; border-radius: 4px; }
+    .meta { color: #666; font-size: 14px; }
+    a { color: #0a58ca; }
+    nav a { display: inline-block; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <nav><a href="./">&larr; Back</a></nav>
+
+  <h1>PIN MCP &mdash; App Purpose</h1>
+  <p class="meta">Self-hosted personal automation tool operated by Julien Marani.</p>
+
+  <h2>Purpose</h2>
+  <p>PIN MCP is a personal automation tool used by Julien Marani to assemble
+  inspiration mood boards for in-house marketing workflows (restaurant food
+  photography, dance studio communications, golf club content). It reads
+  public Pinterest content on behalf of a single authenticated user.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Searches public Pinterest pins and boards by free-text query.</li>
+    <li>Lists the operator&rsquo;s own boards and their pins.</li>
+    <li>Fetches full pin metadata (title, description, image URLs).</li>
+    <li>Bundles selected pins into a temporary zip download (1-hour signed link).</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>Does not publish, post, or modify Pinterest content.</li>
+    <li>Does not create or manage other users&rsquo; accounts.</li>
+    <li>Does not aggregate or resell Pinterest data.</li>
+    <li>Does not run advertising or analytics.</li>
+  </ul>
+
+  <h2>Architecture</h2>
+  <p>The App is a Model Context Protocol (MCP) server that exposes nine tools
+  consumable by Anthropic&rsquo;s Claude assistant. The operator is the sole
+  authorized caller via a Bearer token. All Pinterest tokens are encrypted
+  at rest with AES-256-GCM. The source code is kept in a private repository
+  on GitHub.</p>
+
+  <h2>Required scopes</h2>
+  <ul>
+    <li><code>boards:read</code> &mdash; list the operator&rsquo;s boards.</li>
+    <li><code>pins:read</code> &mdash; search pins and fetch pin metadata.</li>
+    <li><code>user_accounts:read</code> &mdash; resolve the authenticated username.</li>
+  </ul>
+
+  <h2>Hosting</h2>
+  <p>The App is self-hosted on a private Hostinger VPS controlled by the
+  operator. The legal documents (this page and the privacy policy) are
+  hosted as static pages on GitHub Pages so they are accessible even when
+  the App is offline.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:julienmarani98@gmail.com">julienmarani98@gmail.com</a></p>
+</body>
+</html>
